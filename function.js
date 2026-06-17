@@ -87,7 +87,7 @@ console.log(countCharacters("JavaScript")); // 10
 console.log(capitalizeWords("hello world from abidjan")); // "Hello World From Abidjan"
 
 console.log("\n--- Tests Tableaux ---");
-const monTableau =;
+const monTableau = '' ;
 console.log("Max :", findMax(monTableau)); // 21
 console.log("Min :", findMin(monTableau)); // 3
 console.log("Somme :", sumOfArray(monTableau)); // 50
